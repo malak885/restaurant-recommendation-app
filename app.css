@@ -1,0 +1,16 @@
+body {
+    background-color: #f5f7fa;
+}
+
+h1 {
+    text-align: center;
+    color: #ff4b4b;
+}
+
+.stButton > button {
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
